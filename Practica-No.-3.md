@@ -4,4 +4,4 @@
 - Revise con el parámetro `describe` la información del **Pod**.
 - Ahora elimine el anterior **Pod**.
 
-**NOTA**: Hacer todo con comandos declarativos.
+**NOTA:** Hacer todo con comandos declarativos.
