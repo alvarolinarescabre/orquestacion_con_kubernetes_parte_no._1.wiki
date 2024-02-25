@@ -9,4 +9,4 @@
 - Ahora una ves generada la única plantilla implementela por medio de comando declarativo.
 - Revise en su navegador el **Deployment**
 - Revise los logs del **Deployment**.
-- Elimine todo también por medio de comandos declarativo.
+- Elimine todo también por medio de comando declarativo.
